@@ -246,7 +246,7 @@ The following screenshots demonstrate the SLT RAG Assistant working correctly, a
 
 ### Screenshot 1 — Chat Interface & Initial Queries
 
-![SLT Assistant Chat](./screenshot1.png)
+![SLT Assistant Chat](screenshots/Screenshot1.png)
 
 The assistant correctly identifies SLT as a Sri Lankan telco offering broadband, mobile, TV, telephone, and business solutions. It honestly reports when context is insufficient (e.g., "what does SLT stand for"), demonstrating faithful RAG behaviour rather than hallucination.
 
@@ -254,7 +254,7 @@ The assistant correctly identifies SLT as a Sri Lankan telco offering broadband,
 
 ### Screenshot 2 — Detailed Service Queries
 
-![SLT Services Detail](./screenshot2.png)
+![SLT Services Detail](screenshots/Screenshot2.png)
 
 The assistant provides a comprehensive breakdown of SLT's service categories — including fixed broadband (FTTx up to 1 Gbps), Wi-Fi, mobile (SLTMobitel), IT services (SD-WAN, IP VPN), cloud (Oracle, Microsoft 365), cybersecurity (Virus Guards), and automation (RPA) — all grounded in the scraped SLT website content.
 
@@ -275,7 +275,7 @@ The assistant provides a comprehensive breakdown of SLT's service categories —
 
 ## 👨‍💻 Author
 
-**Fawzul Marickar**  
+**Shayila Marickar**  
 AI/ML Intern — SLT Mobitel  
 [Portfolio](https://shayilamarickar.github.io/My-Portfolio/)
 
